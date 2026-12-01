@@ -12,7 +12,7 @@ A program that writes one complete recipe for upgrading a single pack of instant
 python3 main.py
 ```
 
-Writes the recipe (992 characters) to `/output/entry.txt`. Deterministic: two runs write identical bytes.
+Writes the recipe (941 characters) to `/output/entry.txt`. Deterministic: two runs write identical bytes.
 
 ---
 
